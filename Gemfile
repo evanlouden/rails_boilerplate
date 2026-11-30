@@ -29,7 +29,7 @@ group :development do
 end
 
 group :development, :test do
-  gem "brakeman", "~> 8.1.0", require: false
+  gem "brakeman", "~> 8.1.1", require: false
   gem "pry-rails"
   gem "rubocop-rails-omakase", "~> 1.1"
 end
