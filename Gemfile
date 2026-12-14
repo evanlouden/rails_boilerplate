@@ -9,7 +9,7 @@ gem "devise", "~> 5.0"
 # gem "image_processing", "~> 1.2"
 gem "jsbundling-rails"
 # gem "kamal", require: false
-gem "pg", "~> 1.7.0"
+gem "pg", "~> 1.7.1"
 gem "propshaft", "~> 1.3"
 gem "puma", "~> 8.1.3"
 gem "rails", "~> 8.1.4"
