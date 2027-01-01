@@ -1,0 +1,11 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+tool_versions_path = File.expand_path("../.tool-versions", __dir__)
+ruby_version = File.readlines(tool_versions_path, chomp: true).filter_map do |line|
+  line[/\Aruby\s+(\S+)/, 1]
+end.first
+
+abort("Ruby version is missing from #{tool_versions_path}") unless ruby_version
+
+exec("docker", "build", "--build-arg", "RUBY_VERSION=#{ruby_version}", *ARGV)
